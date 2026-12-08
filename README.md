@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/0347-top-k-frequent-elements) |
 | [0877-stone-game](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/0877-stone-game) |
+| [2256-minimum-average-difference](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/2256-minimum-average-difference) |
 | [2553-separate-the-digits-in-an-array](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/2553-separate-the-digits-in-an-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/0238-product-of-array-except-self) |
+| [2256-minimum-average-difference](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/2256-minimum-average-difference) |
 ## Two Pointers
 |  |
 | ------- |
