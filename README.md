@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/0347-top-k-frequent-elements) |
 | [0877-stone-game](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/0877-stone-game) |
+| [1051-height-checker](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/1051-height-checker) |
 | [2256-minimum-average-difference](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/2256-minimum-average-difference) |
 | [2553-separate-the-digits-in-an-array](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/2553-separate-the-digits-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/0347-top-k-frequent-elements) |
+| [1051-height-checker](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/1051-height-checker) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
@@ -110,4 +112,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/0014-longest-common-prefix) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/AniketKumar5155/75DaysLeetCodeChallenge/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
